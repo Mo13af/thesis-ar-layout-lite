@@ -1,0 +1,53 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.brf
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.xdy
+*.ist
+*.glg
+*.glo
+*.gls
+*.acr
+*.acn
+*.alg
+*.glsdefs
+
+# Word/Office temporary files
+~$*.doc*
+~$*.ppt*
+~$*.xls*
+*.tmp
+
+# Python/analysis cache
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+
+# R/Quarto (optional)
+.Rhistory
+.RData
+.Rproj.user/
+
+# Do not ignore exported PDFs/CSVs
+!exports/pdf/**
+!exports/csv/**

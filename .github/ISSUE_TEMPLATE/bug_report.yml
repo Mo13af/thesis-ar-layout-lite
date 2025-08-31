@@ -1,0 +1,24 @@
+name: Bug report (thesis repo)
+description: Report a problem in templates, scripts, or structure
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: desc
+    attributes:
+      label: Description
+      description: What happened? Steps to reproduce.
+      placeholder: |
+        1. Go to ...
+        2. Run ...
+        3. See error ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs/Screenshots

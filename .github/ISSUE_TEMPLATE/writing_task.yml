@@ -1,0 +1,25 @@
+name: Writing task
+description: Create a trackable writing/figure task with Definition of Done
+title: "[TASK] "
+labels: ["writing","to-do"]
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter / Section
+      placeholder: "ch3 / 3.2 Architecture"
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Deliverable
+      description: Describe the exact output to be produced.
+      placeholder: "Figure 3-2 (Architecture), 300dpi PNG + caption"
+  - type: checkboxes
+    id: dod
+    attributes:
+      label: Definition of Done
+      options:
+        - label: Caption with chapter-based numbering added
+        - label: Referenced in text
+        - label: Source file stored under docs/...
+        - label: Exported to exports/pdf or exports/csv
